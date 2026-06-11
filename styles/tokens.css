@@ -1,0 +1,177 @@
+/* =============================================================================
+   VEKTOR — Design Tokens (single source of truth)
+   -----------------------------------------------------------------------------
+   Every brand-dependent and themeable value lives here as a CSS custom property.
+   This file IS the future white-label BrandConfig.theme payload (ТЗ Прил. Б §31):
+   swap these values to re-skin the whole product. Components never hardcode a
+   colour — they read var(--...). Keep semantic naming so a tenant can override
+   intent (e.g. --accent) without touching component code.
+
+   Character: dark, expensive, engineering. Bloomberg terminal × Swiss graphic
+   design × a thin layer of sci-fi. Numbers are the protagonist.
+   Primary accent: ELECTRIC MINT (see rationale in repo notes). Semantic
+   green/red are reserved strictly for status and rate movement.
+   ========================================================================== */
+
+:root {
+  /* ---- Base surfaces: deep graphite-black, layered like instrument panels --- */
+  --bg-void: #06070a;        /* page backdrop, deepest */
+  --bg-base: #0a0b0d;        /* app background (the #0A0B0D zone) */
+  --bg-surface: #0f1115;     /* cards, panels */
+  --bg-surface-2: #14171c;   /* raised / inner panels */
+  --bg-surface-3: #1a1e24;   /* inputs, hover wells */
+  --bg-overlay: #0c0e12;     /* sheets, modals base */
+  --bg-scrim: rgba(4, 5, 7, 0.72); /* backdrop behind sheets */
+
+  /* ---- Hairlines & strokes: 1px, low-opacity, blueprint-grade ---- */
+  --line: rgba(255, 255, 255, 0.06);
+  --line-strong: rgba(255, 255, 255, 0.11);
+  --line-accent: rgba(47, 224, 168, 0.32);
+  --grid-line: rgba(255, 255, 255, 0.022); /* blueprint grid on section bg */
+
+  /* ---- Primary accent — ELECTRIC MINT (cyan-leaning so it never collides
+         with the semantic gain-green used for upticks) ---- */
+  --accent: #2fe0a8;
+  --accent-bright: #5cf0c6;  /* hover / glow core */
+  --accent-dim: #1f9c77;     /* pressed / muted accent */
+  --accent-ink: #04130d;     /* text/icon ON accent fills */
+  --accent-soft: rgba(47, 224, 168, 0.12);  /* tinted fills */
+  --accent-soft-2: rgba(47, 224, 168, 0.06);
+  --accent-glow: rgba(47, 224, 168, 0.45);
+
+  /* ---- Semantic — movement & status ONLY (warmer/cooler than the mint) ---- */
+  --pos: #34d17a;            /* uptick / gain / online (green) */
+  --pos-soft: rgba(52, 209, 122, 0.14);
+  --neg: #f0544f;            /* downtick / loss / error (red) */
+  --neg-soft: rgba(240, 84, 79, 0.14);
+  --warn: #e5a84b;           /* caution / pending (amber) */
+  --warn-soft: rgba(229, 168, 75, 0.14);
+  --info: #4aa8ff;           /* neutral info (blue) */
+  --info-soft: rgba(74, 168, 255, 0.14);
+
+  /* ---- Text: cool near-white, stepped down for hierarchy ---- */
+  --text: #e9edf2;
+  --text-dim: #9aa4b2;
+  --text-muted: #626b78;
+  --text-faint: #3c434d;
+  --text-on-accent: var(--accent-ink);
+
+  /* ---- Typography — set on <html> by next/font, referenced here ---- */
+  --font-display: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  /* Type scale (fluid where it matters) */
+  --fs-display: clamp(2.4rem, 6vw, 4.25rem);
+  --fs-h1: clamp(1.9rem, 4vw, 2.75rem);
+  --fs-h2: clamp(1.45rem, 3vw, 2rem);
+  --fs-h3: 1.2rem;
+  --fs-body: 0.95rem;
+  --fs-sm: 0.84rem;
+  --fs-xs: 0.74rem;
+  --fs-mono-lg: clamp(1.6rem, 4vw, 2.4rem);
+
+  /* ---- Radii ---- */
+  --r-xs: 6px;
+  --r-sm: 9px;
+  --r-md: 13px;
+  --r-lg: 18px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* ---- Elevation: shadow + a thin accent glow vocabulary ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px -8px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 24px 64px -16px rgba(0, 0, 0, 0.7);
+  --shadow-sheet: 0 -24px 64px -12px rgba(0, 0, 0, 0.8);
+  --glow-accent: 0 0 0 1px var(--line-accent), 0 8px 32px -8px var(--accent-glow);
+  --glow-focus: 0 0 0 2px var(--bg-base), 0 0 0 4px var(--accent);
+
+  /* ---- Layout rails ---- */
+  --container: 1200px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --header-h: 64px;
+  --header-h-compact: 52px;
+  --tabbar-h: 64px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* ---- Z-index ladder ---- */
+  --z-canvas: 0;
+  --z-content: 1;
+  --z-header: 60;
+  --z-tabbar: 70;
+  --z-sheet: 90;
+  --z-toast: 100;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+  --dur-slow: 420ms;
+}
+
+/* =============================================================================
+   LIGHT THEME — token overrides only (same component code, re-skinned).
+   Activated by [data-theme="light"] on <html>; an inline script in the document
+   head sets it pre-paint from localStorage / OS preference (no FOUC). The mint
+   accent is deepened so it stays legible as foreground text on light surfaces,
+   and the dark-only glows are toned down to real, soft shadows.
+   ========================================================================== */
+:root[data-theme="light"] {
+  /* surfaces — warm-cool near-white, layered light→lighter for cards */
+  --bg-void: #e7eaee;
+  --bg-base: #f5f6f8;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #eef1f4;
+  --bg-surface-3: #e4e8ed;
+  --bg-overlay: #ffffff;
+  --bg-scrim: rgba(15, 19, 24, 0.42);
+
+  /* hairlines — dark, low-opacity strokes on light */
+  --line: rgba(12, 16, 22, 0.10);
+  --line-strong: rgba(12, 16, 22, 0.18);
+  --line-accent: rgba(10, 150, 108, 0.42);
+  --grid-line: rgba(12, 16, 22, 0.035);
+
+  /* accent — deepened mint: legible as TEXT and as a fill (white ink on it) */
+  --accent: #0a9d70;
+  --accent-bright: #0bb381;
+  --accent-dim: #097a57;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(10, 157, 112, 0.12);
+  --accent-soft-2: rgba(10, 157, 112, 0.05);
+  --accent-glow: rgba(10, 157, 112, 0.30);
+
+  /* semantic — darkened for contrast on light backgrounds */
+  --pos: #0f9d57;
+  --pos-soft: rgba(15, 157, 87, 0.14);
+  --neg: #d83a35;
+  --neg-soft: rgba(216, 58, 53, 0.12);
+  --warn: #b67d18;
+  --warn-soft: rgba(182, 125, 24, 0.14);
+  --info: #2b7fd6;
+  --info-soft: rgba(43, 127, 214, 0.14);
+
+  /* text — near-black stepped down to light-gray ghosts */
+  --text: #0e141b;
+  --text-dim: #495159;
+  --text-muted: #6f7882;
+  --text-faint: #aab2bc;
+
+  /* elevation — soft real shadows replace the dark-mode depth */
+  --shadow-sm: 0 1px 2px rgba(12, 18, 28, 0.06);
+  --shadow-md: 0 8px 24px -10px rgba(12, 18, 28, 0.14);
+  --shadow-lg: 0 24px 64px -18px rgba(12, 18, 28, 0.18);
+  --shadow-sheet: 0 -20px 60px -16px rgba(12, 18, 28, 0.16);
+  --glow-accent: 0 0 0 1px var(--line-accent), 0 10px 30px -12px var(--accent-glow);
+}
+
+/* Honour the OS reduced-motion preference globally (Three.js degrades too). */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}
