@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_2" data-name="Слой 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 3550.17 613">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #6eddac;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <rect class="cls-2" x="2239.35" y="-265.31" width="104.99" height="635.61" rx="52.5" ry="52.5" transform="translate(2344.3427 -2239.3493) rotate(90)"/>
+      <rect class="cls-2" x="2167.87" y="50.07" width="104.99" height="492.66" rx="52.5" ry="52.5" transform="translate(2516.7742 -1923.9652) rotate(90)"/>
+      <rect class="cls-2" x="2237.73" y="244.31" width="104.99" height="632.38" rx="52.5" ry="52.5" transform="translate(2850.734 -1729.7274) rotate(90)"/>
+    </g>
+    <path class="cls-1" d="M487.42,9.23c-3.46-5.73-9.66-9.23-16.35-9.23h-105.22c-6.69,0-12.89,3.5-16.35,9.23L2.77,584.04c-7.68,12.73,1.49,28.96,16.35,28.96h78.02c6.69,0,12.89-3.5,16.35-9.23L402.11,125.29c7.42-12.31,25.28-12.31,32.7,0l288.62,478.48c3.46,5.73,9.66,9.23,16.35,9.23h78.02c14.86,0,24.03-16.23,16.35-28.96L487.42,9.23Z"/>
+    <path class="cls-1" d="M3323.1,282.59l209.77-191.31c35.42-32.31,12.57-91.28-35.37-91.28h0c-13.09,0-25.7,4.89-35.37,13.71l-221.33,201.85c-12.33,11.25-31.2,11.25-43.54,0l-221.33-201.85c-9.67-8.82-22.29-13.71-35.37-13.71h0c-47.94,0-70.8,58.98-35.37,91.28l209.77,191.31c14.05,12.81,14.05,34.93,0,47.74l-209.85,191.38c-35.42,32.31-12.57,91.28,35.37,91.28h0c13.09,0,25.7-4.89,35.37-13.71l221.41-201.92c12.33-11.25,31.2-11.25,43.54,0l221.41,201.92c9.67,8.82,22.29,13.71,35.37,13.71h0c47.94,0,70.8-58.98,35.37-91.28l-209.85-191.38c-14.05-12.81-14.05-34.93,0-47.74Z"/>
+    <path class="cls-1" d="M1430.65,106.69c82.53,0,125.52,39.42,125.52,107.64s-42.99,106.88-125.52,106.88l-266.67.16-52.53.03c-28.98.02-52.46,23.52-52.46,52.5v186.6c0,28.99,23.5,52.5,52.5,52.5h0c28.99,0,52.5-23.5,52.5-52.5v-80.67c0-28.99,23.5-52.5,52.5-52.5h213.32c158.19,0,235.56-95.51,235.56-211.49S1591.64,4.66,1441.06,0h-329.32c-28.99,0-52.5,23.5-52.5,52.5v1.7c0,28.99,23.5,52.5,52.5,52.5h318.9Z"/>
+    <g id="_3cefLM.tif" data-name="3cefLM.tif">
+      <image id="Layer_0" data-name="Layer 0" width="84" height="44" transform="translate(1754.0862 295.6765) scale(.5)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAAAsCAYAAAD7Gp9tAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAgElEQVRoge3QAQnAIAAAQTXwklnJLFuJB2HcJXh+Pme/g8y6HfA3hsYMjRkaMzRmaMzQmKExQ2OGxgyNGRozNGZozNCYoTFDY4bGDI0ZGjM0ZmjM0JihMUNjhsYMjRkaMzRmaMzQmKExQ2OGxgyNGRozNGZozNCYoTFDY4bGDI19sbcDTnMBZHoAAAAASUVORK5CYII="/>
+    </g>
+  </g>
+</svg>
